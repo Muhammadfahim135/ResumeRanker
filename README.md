@@ -234,3 +234,11 @@ of memory.
 - [Matching engine](docs/04-matching-engine.md): formulas, measurements, limits, fairness
 - [Deployment](docs/05-deployment.md): settings, HTTPS, backups, updates
 - [Changelog](CHANGELOG.md)
+
+## License
+
+[GNU Affero General Public License, version 3](LICENSE) (AGPL-3.0). You may use, change and share this project. If you
+share it, or let others use a changed version over a network, you must offer them its source code under the
+same license.
+
+PyMuPDF, which reads the PDF files, is under the AGPL-3.0 or a commercial license from Artifex.

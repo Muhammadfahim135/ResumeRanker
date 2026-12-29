@@ -94,5 +94,4 @@ nothing is pushed or deployed without the owner's approval.
 | Reading files has a time limit but no memory limit | It cannot be tested on the development computer. In Docker, set `mem_limit` for the API |
 | Rate limits are kept in memory | Correct for one API process only. See [Deployment](05-deployment.md#growing) |
 | Accuracy on real resumes is unknown | All test data is invented, because real resumes are personal data |
-| No license file | A choice for the owner. PyMuPDF is under the AGPL or a commercial license, which AGPL-3.0 for this project would fit |
 | English only | The skill list, headings and embedding model assume it |

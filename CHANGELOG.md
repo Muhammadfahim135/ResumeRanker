@@ -39,6 +39,7 @@ from version 2.1 are marked "out of date" until the screening runs again.
 
 ### Project
 - Indexes on foreign keys that had none (migration `0002`).
+- License: AGPL-3.0.
 - Checks on GitHub for every push, benchmarks, and an evaluation of the parser.
 
 ## 2.1.0 and earlier
