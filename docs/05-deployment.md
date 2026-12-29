@@ -33,8 +33,8 @@ contains the language models, so it needs no internet access. Expect an image of
 | Update | `git pull`, then `docker compose up --build -d` |
 | Stop | `docker compose down`. Adding `-v` **deletes all data** |
 
-**Not tested in Docker.** The development computer had no Docker, so these images have not been built or
-run yet. See [what was checked](#what-was-checked).
+**Not yet run in Docker.** GitHub builds both images, but the development computer had no Docker to start them.
+See [what was checked](#what-was-checked).
 
 ### HTTPS
 
@@ -152,6 +152,7 @@ Version 2.2.0, on Windows 11 with Python 3.12, Node 26, PostgreSQL 16 and pgvect
 | The built web app with the headers from `docker/nginx.conf` | Works, including the PDF preview and dark theme |
 | Server log after that workflow | No names, addresses or search words |
 | Secrets in files Git would track | None found |
+| The workflow on GitHub: backend, web app, and building both Docker images | Passed |
 | Known vulnerabilities | npm: none. Python: one in Pillow, see the [assessment](01-audit-and-roadmap.md#6-still-open) |
 | [Speed](04-matching-engine.md#speed) with 1,000 people | Measured |
 
@@ -159,7 +160,7 @@ Version 2.2.0, on Windows 11 with Python 3.12, Node 26, PostgreSQL 16 and pgvect
 
 **Not checked:**
 
-- Building and running the Docker images, nginx itself, and the workflow in `.github/workflows/ci.yml`.
+- Running the Docker images together, and nginx itself.
 - A real LLM. Only the handling of its answers and failures is tested, with a stand-in.
 - A real mail server. Mail was read from `var/outbox`.
 - Many users at the same time.

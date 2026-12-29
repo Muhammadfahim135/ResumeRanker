@@ -42,8 +42,8 @@ database.
 
 ### With Docker
 
-These images have not been built on the development computer, which has no Docker. The workflow in
-`.github/workflows/ci.yml` builds them on GitHub.
+GitHub builds these images on every push to `main`, but nobody has run them yet, because the development computer
+has no Docker.
 
 ```
 python backend/manage.py env
@@ -217,7 +217,7 @@ of memory.
 - Accuracy on real resumes has not been measured, because all test data is invented. Unusual layouts can be read in the wrong order; corrections by hand fix this.
 - Removing personal details follows rules, so an unusual wording can remain. Check results across groups, as your local law requires.
 - One API process does everything, which suits a team with thousands of resumes, not a public service. See [Growing](docs/05-deployment.md#growing).
-- Not tested: the Docker images, a real LLM, a real mail server, and many users at once. See [what was checked](docs/05-deployment.md#what-was-checked).
+- Not tested: running the Docker images, a real LLM, a real mail server, and many users at once. See [what was checked](docs/05-deployment.md#what-was-checked).
 
 ## Ideas for later
 

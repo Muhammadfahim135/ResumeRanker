@@ -90,7 +90,7 @@ nothing is pushed or deployed without the owner's approval.
 | Item | Why it is open |
 |---|---|
 | Pillow `GHSA-rr9w-vmjp-9cg9` | No fixed release exists. It concerns `ImageMath`, which this project does not use |
-| Docker images have never been built | The development computer has no Docker. The workflow on GitHub builds them |
+| Docker images have never been run | The development computer has no Docker. The workflow on GitHub builds them, but does not start them |
 | Reading files has a time limit but no memory limit | It cannot be tested on the development computer. In Docker, set `mem_limit` for the API |
 | Rate limits are kept in memory | Correct for one API process only. See [Deployment](05-deployment.md#growing) |
 | Accuracy on real resumes is unknown | All test data is invented, because real resumes are personal data |
