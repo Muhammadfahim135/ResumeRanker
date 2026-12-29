@@ -110,6 +110,19 @@ def find_job(text: str, jobs: list[Job]) -> Job | None:
     return None
 
 
+# "Newest" is only said of a posting. "Latest" can also be the job a candidate holds, so it needs "my", "our" or "for".
+_NEWEST_JOB = re.compile(
+    r"\b(?:newest|(?:my|our|for|for the) (?:latest|most recent)) (open )?(?:job|role|position|opening|vacancy)\b", re.I)
+
+
+def newest_job(text: str, jobs: list[Job]) -> Job | None:
+    """The job created last, when the question asks for "my newest job" instead of naming one."""
+    asked = _NEWEST_JOB.search(text)
+    if not asked:
+        return None
+    return max((j for j in jobs if not asked[1] or j.status == JobStatus.OPEN), key=lambda j: j.created_at, default=None)
+
+
 def find_candidates(text: str, people: list[Candidate]) -> list[Candidate]:
     """Candidates named in the text, in order of mention. Single names count when unambiguous."""
     lowered = text.lower()
@@ -685,7 +698,7 @@ def answer(db: Session, user: User, text: str, context: dict | None = None) -> A
     context = context or {}
     jobs = list(db.scalars(select(Job).where(Job.owner_id == user.id)
                            .order_by((Job.status == JobStatus.OPEN).desc(), Job.created_at.desc())))
-    named = find_job(text, jobs)
+    named = find_job(text, jobs) or newest_job(text, jobs)
     job = named or next((j for j in jobs if str(j.id) == context.get("job_id")), None)
     if job is None and sum(j.status == JobStatus.OPEN for j in jobs) == 1:
         job = jobs[0]

@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- The assistant understands "my newest job". It used to ask which job was meant, or answered about another one.
+
 ## 2.2.0 (29 December 2026)
 
 An upgrade of the existing application. The [assessment](docs/01-audit-and-roadmap.md) lists what was found first.

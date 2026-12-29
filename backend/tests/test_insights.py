@@ -61,6 +61,36 @@ def test_a_skill_question_is_not_mistaken_for_a_job(screened):
     assert "Python Engineer" in ask(recruiter, "Summarise the Python job")["answer"]["content"]
 
 
+@pytest.fixture
+def newer_job(screened):
+    """A second job, created after the screened one and closed. Hannah is its only candidate."""
+    recruiter, _, people = screened
+    job = recruiter.post("/jobs", json={"title": "Marketing Specialist", "description": "Plan and run campaigns with the team.",
+                                        "required_skills": ["SEO"], "status": "closed"}, status=201)
+    recruiter.post(f"/candidates/{people['Hannah Schmidt']}/applications/{job['id']}", status=201)
+    recruiter.post(f"/screening/jobs/{job['id']}/run", json={})
+    return job
+
+
+@pytest.mark.parametrize("question", [
+    "Show the top candidates for my newest job",  # a ready-made question on the Assistant page
+    "Top candidates for the latest job", "Who ranks highest for our most recent opening?"])
+def test_the_newest_job_is_the_one_created_last(screened, newer_job, question):
+    answer = ask(screened[0], question)["answer"]
+    assert answer["payload"]["job_id"] == newer_job["id"] and "Marketing Specialist" in answer["content"]
+    assert [r["cells"][0] for r in answer["payload"]["rows"]] == ["Hannah Schmidt"]
+
+
+def test_the_newest_open_job_leaves_out_closed_ones(screened, newer_job):
+    assert "Senior Backend Engineer" in ask(screened[0], "Summarise my newest open job")["answer"]["content"]
+
+
+@pytest.mark.parametrize("question", ["What was Omar's most recent job?", "Who used Docker in the latest role?"])
+def test_a_job_that_a_candidate_held_is_not_the_newest_job(screened, newer_job, question):
+    answer = ask(screened[0], question)["answer"]
+    assert "Marketing Specialist" not in answer["content"] and answer["payload"]["job_id"] != newer_job["id"]
+
+
 def test_an_llm_never_learns_who_the_candidates_are(screened, monkeypatch):
     prompts = []
 
