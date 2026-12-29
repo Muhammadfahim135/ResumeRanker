@@ -1,0 +1,49 @@
+# Groups of skills that transfer to one another. A candidate who lacks a required skill but has
+# another from the same group gets partial, clearly labelled credit.
+PostgreSQL, MySQL, MariaDB, SQL Server, Oracle Database, SQLite
+MongoDB, DynamoDB, Cassandra, Firebase
+React, Vue.js, Angular, Svelte
+React, Next.js
+JavaScript, TypeScript
+Node.js, Express.js, NestJS
+FastAPI, Django, Flask
+Java, Kotlin, Scala
+C#, Java
+C, C++, Rust
+AWS, Azure, Google Cloud
+Docker, Kubernetes
+Terraform, Ansible, Infrastructure as Code
+Jenkins, GitHub Actions, GitLab CI, CI/CD
+TensorFlow, PyTorch, Keras
+Tableau, Power BI, Looker
+Snowflake, BigQuery, Amazon Redshift, Databricks
+Apache Spark, Hadoop, Databricks
+RabbitMQ, Apache Kafka
+Selenium, Cypress, Playwright
+Jest, Pytest, JUnit
+React Native, Flutter
+Android Development, Kotlin
+iOS Development, Swift
+Prometheus, Grafana, Datadog, Monitoring
+Figma, Sketch App, Adobe XD
+UI Design, UX Design, Interaction Design
+Photoshop, Illustrator, InDesign
+SEO, SEM, Google Ads
+Google Ads, Facebook Ads
+Salesforce, HubSpot, CRM
+QuickBooks, SAP, Oracle Financials
+IFRS, GAAP
+Agile, Scrum, Kanban
+Excel, Google Sheets
+SPSS, SAS, R
+SQL, PL/SQL, T-SQL
+Machine Learning, Deep Learning, Scikit-learn
+Natural Language Processing, Large Language Models
+Data Analysis, Business Intelligence, Data Visualization
+Project Management, Program Management
+Recruitment, Onboarding
+Customer Service, Customer Success, Account Management
+ETL, Data Pipelines, Airflow, dbt
+Penetration Testing, Vulnerability Assessment
+Accounts Payable, Accounts Receivable, Accounting
+Content Marketing, Copywriting

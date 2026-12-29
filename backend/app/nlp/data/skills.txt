@@ -1,0 +1,378 @@
+# Skill taxonomy.  Format:  Canonical name | alias, alias, ...
+# [Category : kind]  starts a category.
+# "!" marks a name that is also an everyday word. It only counts inside a skills section or
+# next to other recognised skills, and is matched case-sensitively.
+
+[Programming Languages : technical]
+Python | python3, python 3, py3
+JavaScript | javascript es6, es6, ecmascript, vanilla js
+TypeScript | type script
+Java | java 8, java 11, java 17, core java, j2ee, java ee
+C++ | cpp, c plus plus
+C# | c sharp, csharp
+!C | c language, c programming
+!Go | golang
+!R | r programming, r language, rstudio
+!Rust | rust lang
+!Swift | swift 5
+Kotlin
+PHP | php 7, php 8
+Ruby
+Scala
+Perl
+MATLAB
+!Dart
+Objective-C | objective c
+Shell Scripting | bash, bash scripting, shell script, shell scripts, powershell
+SQL | structured query language
+PL/SQL | plsql, pl sql
+T-SQL | tsql, transact-sql
+VBA | visual basic for applications, excel vba
+Solidity
+Elixir
+Haskell
+
+[Frontend : technical]
+React | react.js, reactjs, react js
+Next.js | nextjs, next js
+Vue.js | vue, vuejs, vue 3
+Angular | angularjs, angular.js, angular 2+
+Svelte | sveltekit
+Redux | redux toolkit
+HTML | html5, html 5
+CSS | css3, css 3
+Sass | scss
+Tailwind CSS | tailwind, tailwindcss
+Bootstrap | bootstrap 5
+Material UI | mui, material-ui
+jQuery
+Webpack
+Vite | vitejs
+Responsive Design | responsive web design, mobile-first design
+Web Accessibility | wcag, a11y, accessibility standards
+D3.js | d3
+WebSockets | websocket, socket.io
+Storybook
+
+[Backend : technical]
+Node.js | nodejs, node js
+Express.js | expressjs, express js
+NestJS | nest.js
+FastAPI | fast api
+Django | django rest framework, drf
+Flask
+Spring Boot | springboot, spring framework, spring mvc
+.NET | dotnet, .net core, asp.net, asp.net core, dot net
+Laravel
+Ruby on Rails | rails, ror
+GraphQL
+REST APIs | rest api, restful api, restful apis, restful services, restful web services, restful
+gRPC
+Microservices | microservice architecture, microservices architecture, micro-services
+RabbitMQ
+Apache Kafka | kafka
+Celery
+OAuth | oauth2, oauth 2.0
+JWT | json web tokens, json web token
+API Design | api development, api integration, api integrations
+
+[Mobile : technical]
+Android Development | android, android sdk, android studio, jetpack compose
+iOS Development | ios, swiftui, xcode
+React Native
+Flutter
+
+[Databases : technical]
+PostgreSQL | postgres, postgresql database
+MySQL
+MariaDB
+SQL Server | microsoft sql server, mssql, ms sql, ms sql server
+Oracle Database | oracle db, oracle 12c, oracle 19c
+SQLite
+MongoDB | mongo
+Redis
+Cassandra | apache cassandra
+DynamoDB | amazon dynamodb
+Elasticsearch | elastic search, opensearch
+Neo4j
+Firebase | firestore
+Database Design | database modeling, data modeling, data modelling, schema design
+Query Optimization | sql tuning, query tuning, performance tuning
+
+[Cloud : technical]
+AWS | amazon web services, aws cloud
+Azure | microsoft azure
+Google Cloud | gcp, google cloud platform
+AWS Lambda | lambda functions
+Amazon EC2 | ec2
+Amazon S3 | s3
+Serverless | serverless architecture
+Cloud Architecture | cloud infrastructure, cloud computing
+Heroku
+Vercel
+
+[DevOps : technical]
+Docker | containerization, docker compose
+Kubernetes | k8s, eks, aks, gke
+Terraform
+Ansible
+Jenkins
+GitHub Actions
+GitLab CI | gitlab ci/cd, gitlab-ci
+CI/CD | cicd, ci / cd, continuous integration, continuous delivery, continuous deployment, ci/cd pipelines
+Git | github, gitlab, version control, bitbucket
+Linux | ubuntu, red hat, rhel, centos, unix
+Nginx
+Prometheus
+Grafana
+Datadog
+Monitoring | observability, application monitoring
+Helm | helm charts
+Infrastructure as Code | iac
+
+[Data Engineering : technical]
+Apache Spark | spark, pyspark
+Hadoop | hdfs, hive
+Airflow | apache airflow
+dbt | data build tool
+Snowflake
+BigQuery | google bigquery
+Amazon Redshift | redshift
+Databricks
+ETL | elt, etl pipelines, etl development
+Data Pipelines | data pipeline
+Data Warehousing | data warehouse, data warehouses
+
+[Data Analysis : technical]
+Data Analysis | data analytics, analyzing data, data analyst
+Data Visualization | data visualisation, dashboards, dashboarding
+Tableau
+Power BI | powerbi, microsoft power bi
+Looker | looker studio, google data studio
+Excel | microsoft excel, ms excel, advanced excel, pivot tables, vlookup
+Google Sheets
+Statistics | statistical analysis, statistical modeling, statistical modelling
+A/B Testing | ab testing, a/b tests, split testing, experimentation
+SPSS
+SAS
+Pandas
+NumPy
+Matplotlib | seaborn
+Jupyter | jupyter notebook, jupyter notebooks
+Business Intelligence | bi tools
+Google Analytics | ga4
+
+[AI & Machine Learning : technical]
+Machine Learning | ml models, supervised learning, unsupervised learning
+Deep Learning | neural networks, neural network
+Natural Language Processing | nlp
+Computer Vision | image processing, image recognition
+TensorFlow
+PyTorch
+Keras
+Scikit-learn | sklearn, scikit learn
+XGBoost | lightgbm, gradient boosting
+Hugging Face | huggingface
+Large Language Models | llm, llms, gpt, generative ai
+LangChain
+Prompt Engineering
+Retrieval-Augmented Generation | rag
+OpenCV
+spaCy
+NLTK
+MLOps | mlflow, model deployment, kubeflow
+Recommendation Systems | recommender systems
+Time Series Forecasting | time series, time-series analysis, forecasting models
+Feature Engineering
+
+[Testing & QA : technical]
+Unit Testing | unit tests
+Test Automation | automated testing, automation testing
+Selenium | selenium webdriver
+Cypress
+Playwright
+Jest
+Pytest
+JUnit
+Postman
+Manual Testing | test cases, test case design
+Quality Assurance | software testing, qa testing
+Load Testing | performance testing, jmeter
+
+[Security : technical]
+Cybersecurity | cyber security, information security, infosec
+Penetration Testing | pen testing, ethical hacking
+SIEM | splunk
+Network Security | firewalls, firewall
+Vulnerability Assessment | vulnerability management
+Incident Response
+OWASP | owasp top 10
+Identity and Access Management | iam
+ISO 27001
+Risk Assessment
+
+[Networking & Systems : technical]
+Networking | tcp/ip, computer networks, network administration
+Cisco | cisco ios, ccna routing
+Active Directory
+Windows Server
+VMware | virtualization
+Technical Support | it support, help desk, helpdesk, desktop support
+System Administration | systems administration, sysadmin
+
+[Software Practices : technical]
+Agile | agile methodology, agile methodologies, agile development
+Scrum | scrum ceremonies, sprint planning
+Kanban
+Jira
+Confluence
+System Design | software architecture, distributed systems
+Object-Oriented Programming | oop, object oriented programming, object-oriented design
+Design Patterns
+Data Structures | algorithms, data structures and algorithms
+Code Review | code reviews
+Test-Driven Development | tdd
+Technical Documentation | technical writing
+
+[Design : technical]
+Figma
+Sketch App | sketch
+Adobe XD
+Photoshop | adobe photoshop
+Illustrator | adobe illustrator
+InDesign | adobe indesign
+After Effects | adobe after effects
+Premiere Pro | adobe premiere pro, adobe premiere
+UI Design | user interface design, ui/ux design, ui/ux
+UX Design | user experience design, user experience
+User Research | usability testing, user interviews
+Wireframing | wireframes, wireframe
+Prototyping | prototypes, interactive prototypes
+Design Systems | design system
+Interaction Design
+Graphic Design
+Typography
+Video Editing
+AutoCAD
+SolidWorks
+
+[Marketing : technical]
+SEO | search engine optimization, search engine optimisation
+SEM | search engine marketing, ppc, pay-per-click
+Google Ads | adwords, google adwords
+Social Media Marketing | social media management, social media
+Content Marketing | content strategy
+Copywriting
+Email Marketing | mailchimp, email campaigns
+Digital Marketing | online marketing
+Marketing Automation | marketo
+Brand Management | branding, brand strategy
+Market Research
+Campaign Management | marketing campaigns
+Facebook Ads | meta ads
+Event Management | event planning
+Public Relations | media relations
+
+[Sales & Customer : technical]
+Salesforce | salesforce crm
+HubSpot
+CRM | customer relationship management, crm software
+Business Development
+Lead Generation | prospecting
+Account Management | key account management
+Sales Strategy | sales planning
+Negotiation | contract negotiation
+Customer Service | customer support, customer care
+Customer Success
+Cold Calling
+Sales Forecasting
+
+[Finance & Accounting : technical]
+Accounting | general ledger, bookkeeping
+Financial Analysis | financial analyst
+Financial Modeling | financial modelling
+Financial Reporting | financial statements
+Budgeting | budget management, budget planning
+Auditing | internal audit, external audit
+Taxation | tax preparation, tax compliance
+Accounts Payable
+Accounts Receivable
+Payroll | payroll processing
+QuickBooks
+SAP | sap fico, sap erp, sap s/4hana
+Oracle Financials | oracle erp
+IFRS
+GAAP | us gaap
+Reconciliation | bank reconciliation, account reconciliation
+Risk Management
+Cost Accounting | cost control
+
+[Human Resources : technical]
+Recruitment | talent acquisition, recruiting, sourcing candidates
+Onboarding | employee onboarding
+Employee Relations
+Performance Management | performance appraisal, performance appraisals
+HRIS | workday, bamboohr
+Compensation and Benefits | benefits administration
+Labor Law | employment law, labour law
+Training and Development | learning and development, employee training
+HR Policies | hr policy
+
+[Operations & Project Management : technical]
+Project Management | managing projects, project planning
+Program Management
+Product Management | product roadmap, product strategy
+Stakeholder Management | stakeholder engagement
+Supply Chain Management | supply chain
+Logistics
+Procurement | purchasing, vendor management
+Inventory Management | inventory control, stock management
+Process Improvement | process optimization, business process improvement
+Six Sigma | lean six sigma
+Lean Manufacturing
+Quality Control
+Requirements Gathering | requirements analysis, business requirements
+Business Analysis | business analyst
+ERP | erp systems
+Microsoft Office | ms office, office 365, microsoft 365
+Operations Management
+
+[Healthcare : technical]
+Patient Care | direct patient care
+Electronic Health Records | ehr, emr, electronic medical records
+Clinical Assessment | patient assessment
+Medication Administration
+HIPAA | hipaa compliance
+Basic Life Support | bls
+Advanced Cardiac Life Support | acls
+Infection Control
+Triage
+Clinical Research | clinical trials
+Phlebotomy
+Care Planning | care plans
+
+[Education : technical]
+Curriculum Development | curriculum design
+Lesson Planning | lesson plans
+Classroom Management
+Instructional Design
+E-Learning | learning management system, lms, moodle
+
+[Soft Skills : soft]
+Communication | communication skills, verbal communication, written communication, interpersonal communication
+Leadership | team leadership, leading teams, leadership skills
+Teamwork | team player, collaboration, cross-functional collaboration, collaborative
+Problem Solving | problem-solving, troubleshooting
+Critical Thinking | analytical thinking, analytical skills
+Time Management | prioritization, meeting deadlines
+Adaptability | flexibility, adaptable
+Creativity | creative thinking
+Attention to Detail | detail-oriented, detail oriented
+Decision Making | decision-making
+Mentoring | coaching, mentorship, mentored
+Conflict Resolution
+Presentation Skills | public speaking, presentations
+Emotional Intelligence | empathy
+Organization | organizational skills, organisational skills, well organized
+Work Ethic | self-motivated, self motivated, initiative
+Multitasking | multi-tasking

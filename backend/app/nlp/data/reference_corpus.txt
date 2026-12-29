@@ -1,0 +1,53 @@
+# Reference corpus used only to learn how common each term is (the IDF part of TF-IDF).
+# It is fixed, so a score never depends on which other resumes happen to be in the database.
+# Changing this file changes scores: bump ENGINE_VERSION in matching.py when you do.
+Backend software engineer building web services and REST APIs with Python, Django and PostgreSQL. Designed database schemas, wrote unit tests, deployed applications with Docker and improved response times for high traffic systems.
+Frontend developer creating responsive web applications with React, TypeScript and CSS. Worked with designers to implement interfaces, improved accessibility and page performance, and maintained a shared component library.
+Full stack developer delivering features across a JavaScript frontend and Node.js backend. Integrated third party payment services, managed cloud deployments and supported production releases for customers.
+Java developer working on enterprise applications using Spring Boot, microservices and Oracle databases. Participated in code reviews, agile ceremonies and system design for banking clients.
+Mobile application developer publishing Android and iOS apps. Implemented offline storage, push notifications and analytics, and worked with product managers to plan each release.
+Data scientist developing machine learning models for prediction and classification. Cleaned large datasets, engineered features, evaluated model accuracy and presented findings to business stakeholders.
+Machine learning engineer deploying deep learning models to production. Built training pipelines, optimised inference and monitored model quality using Python, PyTorch and cloud infrastructure.
+Data analyst preparing dashboards and reports in Excel, SQL and Power BI. Analysed sales trends, automated weekly reporting and helped teams make decisions based on data.
+Data engineer building ETL pipelines and data warehouses. Processed streaming data with Spark and Kafka, scheduled workflows and ensured data quality for analytics teams.
+DevOps engineer automating infrastructure with Terraform and Kubernetes. Maintained continuous integration pipelines, monitored system reliability and reduced deployment time across environments.
+System administrator managing Linux and Windows servers, networks, backups and user accounts. Resolved support tickets, documented procedures and maintained hardware and software inventory.
+Cybersecurity analyst monitoring security alerts, investigating incidents and performing vulnerability assessments. Wrote security policies and trained employees on safe practices.
+Quality assurance engineer writing test plans, automated tests and bug reports. Worked with developers to reproduce defects and verify fixes before each software release.
+IT support specialist providing technical assistance to employees by phone, email and in person. Installed software, configured laptops and resolved hardware and network problems.
+Product manager defining the roadmap, gathering customer requirements and prioritising features. Coordinated engineering, design and marketing teams to launch products and measure adoption.
+Project manager planning schedules, budgets and resources for construction and technology projects. Led team meetings, managed risks and reported progress to senior stakeholders.
+Business analyst documenting processes, gathering requirements and preparing specifications. Facilitated workshops with stakeholders and supported testing of new business systems.
+User experience designer conducting user research, creating wireframes and prototypes in Figma. Ran usability tests and refined designs for web and mobile products.
+Graphic designer producing logos, brochures, social media graphics and packaging using Photoshop and Illustrator. Managed several client projects and met tight deadlines.
+Digital marketing specialist running search, email and social media campaigns. Optimised advertising spend, tracked conversions and improved website traffic through content and SEO.
+Content writer producing articles, blog posts and website copy. Researched topics, edited drafts, followed brand guidelines and worked with marketing teams on publishing calendars.
+Sales executive generating leads, presenting products and negotiating contracts with clients. Exceeded quarterly targets, maintained customer relationships and updated records in the CRM.
+Account manager responsible for a portfolio of corporate clients. Renewed contracts, resolved service issues, identified new opportunities and coordinated with internal teams.
+Customer service representative answering calls and emails, processing orders and handling complaints. Maintained high satisfaction ratings and trained new members of the team.
+Retail store manager supervising staff, scheduling shifts and controlling inventory. Increased store revenue, improved merchandising and ensured excellent customer experience.
+Accountant preparing financial statements, tax returns and monthly reconciliations. Managed accounts payable and receivable and assisted external auditors with annual audits.
+Financial analyst building financial models, budgets and forecasts. Analysed variances, prepared management reports and supported investment decisions for company leadership.
+Auditor evaluating internal controls and compliance with accounting standards. Planned audit engagements, documented findings and recommended improvements to clients.
+Human resources manager overseeing recruitment, onboarding, payroll and employee relations. Developed policies, conducted performance reviews and organised training programmes.
+Recruiter sourcing candidates, screening applications and scheduling interviews. Partnered with hiring managers, maintained the applicant tracking system and negotiated offers.
+Operations manager improving processes, managing suppliers and leading teams. Reduced costs, monitored performance indicators and ensured services were delivered on time.
+Supply chain coordinator arranging shipments, tracking inventory and negotiating with vendors. Forecast demand, resolved delays and maintained accurate logistics records.
+Registered nurse providing patient care, administering medication and maintaining medical records. Worked with physicians in a busy hospital ward and supported patients and their families.
+Medical laboratory technician collecting samples, performing tests and recording results. Maintained equipment, followed safety protocols and reported findings to clinicians.
+Pharmacist dispensing prescriptions, advising patients on medicines and checking for interactions. Managed stock levels and supervised pharmacy assistants.
+Teacher planning lessons, assessing students and communicating with parents. Created an inclusive classroom, used educational technology and organised school activities.
+University lecturer teaching undergraduate courses, supervising research projects and publishing academic papers. Developed curriculum and contributed to department committees.
+Mechanical engineer designing components in SolidWorks, running simulations and supporting manufacturing. Prepared technical drawings and improved product reliability.
+Civil engineer supervising construction sites, preparing structural designs and cost estimates. Ensured projects met safety regulations and quality standards.
+Electrical engineer designing circuits, testing equipment and maintaining power systems. Prepared documentation and worked with contractors on installation projects.
+Manufacturing supervisor leading production teams, enforcing safety standards and improving output. Applied lean methods and monitored quality control on the assembly line.
+Lawyer drafting contracts, conducting legal research and representing clients. Advised companies on employment law, compliance and dispute resolution.
+Administrative assistant managing calendars, arranging travel, preparing documents and greeting visitors. Maintained filing systems and supported senior managers in a busy office.
+Executive assistant coordinating meetings, preparing presentations and handling confidential correspondence for company directors.
+Chef preparing menus, managing kitchen staff and controlling food costs. Maintained hygiene standards and created seasonal dishes for a busy restaurant.
+Hotel manager overseeing reservations, guest services and housekeeping teams. Improved occupancy rates and handled guest feedback professionally.
+Event coordinator planning conferences, managing budgets and vendors, and supervising event staff. Handled registration, logistics and promotion for large audiences.
+Social worker assessing client needs, developing care plans and connecting families with community services. Maintained case records and collaborated with agencies.
+Research assistant reviewing literature, collecting data and preparing reports. Performed statistical analysis and contributed to publications and grant applications.
+Driver delivering goods safely and on schedule, maintaining the vehicle and keeping accurate delivery records. Provided friendly service to customers.

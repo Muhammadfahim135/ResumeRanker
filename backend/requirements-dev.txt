@@ -1,0 +1,7 @@
+-r requirements.txt
+pytest>=8.3
+pytest-xdist>=3.6
+ruff>=0.8
+
+# Self-contained PostgreSQL + pgvector for running without Docker.
+pixeltable-pgserver>=0.3

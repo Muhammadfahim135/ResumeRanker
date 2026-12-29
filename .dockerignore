@@ -1,0 +1,16 @@
+# Secrets and local data never enter an image.
+.env
+.env.*
+!.env.example
+.git
+.claude
+**/node_modules
+**/dist
+**/__pycache__
+**/.pytest_cache
+**/.ruff_cache
+backend/.venv
+backend/.models
+backend/var
+backend/tests
+docs

@@ -1,0 +1,27 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Local runtime data: uploaded resumes, dev database, model weights, outgoing mail
+backend/var/
+backend/.models/
+
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+coverage/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

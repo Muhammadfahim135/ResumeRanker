@@ -1,0 +1,194 @@
+{
+  "engine_version": "2.2.0",
+  "jobs": 10,
+  "resumes": 60,
+  "weights": {
+    "keyword": 15,
+    "semantic": 25,
+    "skills": 35,
+    "experience": 15,
+    "education": 10
+  },
+  "methods": {
+    "Plain TF-IDF, fitted on these resumes": {
+      "ndcg": 0.9288,
+      "map": 0.9396,
+      "pairs": 0.8179,
+      "ndcg_interval": [
+        0.9156,
+        0.943
+      ]
+    },
+    "Keyword signal (TF-IDF)": {
+      "ndcg": 0.9257,
+      "map": 0.9225,
+      "pairs": 0.8057,
+      "ndcg_interval": [
+        0.9128,
+        0.938
+      ]
+    },
+    "One embedding per document": {
+      "ndcg": 0.9467,
+      "map": 0.9837,
+      "pairs": 0.9158,
+      "ndcg_interval": [
+        0.9309,
+        0.9638
+      ]
+    },
+    "Meaning signal (embeddings per passage)": {
+      "ndcg": 0.9491,
+      "map": 0.9804,
+      "pairs": 0.9086,
+      "ndcg_interval": [
+        0.9363,
+        0.9622
+      ]
+    },
+    "Skills signal": {
+      "ndcg": 0.8959,
+      "map": 0.8511,
+      "pairs": 0.7629,
+      "ndcg_interval": [
+        0.865,
+        0.9259
+      ]
+    },
+    "Keyword and meaning, equal weights": {
+      "ndcg": 0.9241,
+      "map": 0.9458,
+      "pairs": 0.8452,
+      "ndcg_interval": [
+        0.8961,
+        0.9503
+      ]
+    },
+    "All five signals, default weights": {
+      "ndcg": 0.9433,
+      "map": 0.9592,
+      "pairs": 0.889,
+      "ndcg_interval": [
+        0.9266,
+        0.96
+      ]
+    },
+    "Default without keywords": {
+      "ndcg": 0.9418,
+      "map": 0.9537,
+      "pairs": 0.8807,
+      "ndcg_interval": [
+        0.9239,
+        0.9584
+      ]
+    },
+    "Default without meaning": {
+      "ndcg": 0.9374,
+      "map": 0.9508,
+      "pairs": 0.8765,
+      "ndcg_interval": [
+        0.9216,
+        0.9541
+      ]
+    },
+    "Default without skills": {
+      "ndcg": 0.9385,
+      "map": 0.9817,
+      "pairs": 0.8994,
+      "ndcg_interval": [
+        0.9091,
+        0.9634
+      ]
+    },
+    "Default without experience": {
+      "ndcg": 0.9321,
+      "map": 0.9375,
+      "pairs": 0.8577,
+      "ndcg_interval": [
+        0.9132,
+        0.9504
+      ]
+    },
+    "Default without education": {
+      "ndcg": 0.9414,
+      "map": 0.9592,
+      "pairs": 0.8827,
+      "ndcg_interval": [
+        0.9253,
+        0.9575
+      ]
+    }
+  },
+  "comparisons": [
+    {
+      "a": "Meaning signal (embeddings per passage)",
+      "b": "Keyword signal (TF-IDF)",
+      "difference": 0.0234,
+      "p": 0.0137
+    },
+    {
+      "a": "All five signals, default weights",
+      "b": "Keyword signal (TF-IDF)",
+      "difference": 0.0176,
+      "p": 0.0703
+    },
+    {
+      "a": "All five signals, default weights",
+      "b": "Meaning signal (embeddings per passage)",
+      "difference": -0.0059,
+      "p": 0.4375
+    },
+    {
+      "a": "All five signals, default weights",
+      "b": "Skills signal",
+      "difference": 0.0474,
+      "p": 0.0039
+    },
+    {
+      "a": "All five signals, default weights",
+      "b": "Default without keywords",
+      "difference": 0.0014,
+      "p": 1.0
+    },
+    {
+      "a": "All five signals, default weights",
+      "b": "Default without meaning",
+      "difference": 0.0059,
+      "p": 0.3125
+    }
+  ],
+  "mean_position": {
+    "Keyword signal (TF-IDF)": {
+      "same_words": 1.0,
+      "other_words": 4.1,
+      "partial": 3.8,
+      "listed_only": 3.9,
+      "adjacent": 11.8,
+      "junior": 2.4
+    },
+    "Meaning signal (embeddings per passage)": {
+      "same_words": 1.0,
+      "other_words": 3.1,
+      "partial": 3.0,
+      "listed_only": 5.0,
+      "adjacent": 9.3,
+      "junior": 3.1
+    },
+    "Skills signal": {
+      "same_words": 1.1,
+      "other_words": 4.0,
+      "partial": 4.5,
+      "listed_only": 2.9,
+      "adjacent": 11.4,
+      "junior": 3.4
+    },
+    "All five signals, default weights": {
+      "same_words": 1.0,
+      "other_words": 3.4,
+      "partial": 3.5,
+      "listed_only": 4.4,
+      "adjacent": 7.6,
+      "junior": 2.8
+    }
+  }
+}

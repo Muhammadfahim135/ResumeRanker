@@ -1,0 +1,13 @@
+# A specific skill that cannot be used without a broader one, as "broader: specific, specific".
+# Naming the specific skill counts as evidence of the broader one. Only certain implications belong
+# here. Skills that are merely similar go in related_skills.txt, which gives partial credit.
+AWS: AWS Lambda, Amazon Redshift, DynamoDB, Amazon EC2, Amazon S3
+Google Cloud: BigQuery
+Python: Django, Flask, FastAPI, Pandas, NumPy, Scikit-learn, Pytest, Celery
+Java: Spring Boot
+JavaScript: TypeScript, React, Vue.js, Angular, Svelte, Next.js, Node.js, Express.js, NestJS, jQuery
+React: Next.js
+PHP: Laravel
+Ruby: Ruby on Rails
+SQL: PostgreSQL, MySQL, MariaDB, SQL Server, Oracle Database, SQLite, PL/SQL, T-SQL, BigQuery, Snowflake
+Machine Learning: Deep Learning, Scikit-learn, TensorFlow, PyTorch

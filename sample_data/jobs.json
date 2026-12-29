@@ -1,0 +1,141 @@
+[
+  {
+    "title": "Senior Backend Engineer",
+    "department": "Engineering",
+    "location": "Remote",
+    "employment_type": "full_time",
+    "experience_level": "senior",
+    "min_years": 5,
+    "max_years": null,
+    "education_level": "bachelor",
+    "education_fields": [
+      "Computer Science"
+    ],
+    "description": "We are looking for a senior backend engineer to design and run the services behind our payments product. You will own Python APIs from design to production and help the team keep them fast and dependable.",
+    "responsibilities": [
+      "Design, build and maintain REST APIs in Python",
+      "Model data and tune queries in PostgreSQL for high-volume workloads",
+      "Deploy and monitor containerised services in the cloud",
+      "Review code and mentor other engineers"
+    ],
+    "qualifications": [
+      "Experience breaking large applications into smaller services",
+      "A habit of writing automated tests"
+    ],
+    "required_skills": [
+      "Python",
+      "PostgreSQL",
+      "REST APIs",
+      "Docker",
+      "AWS"
+    ],
+    "preferred_skills": [
+      "FastAPI",
+      "Kubernetes",
+      "Apache Kafka",
+      "Redis"
+    ]
+  },
+  {
+    "title": "Frontend Developer",
+    "department": "Engineering",
+    "location": "Berlin, Germany",
+    "employment_type": "full_time",
+    "experience_level": "mid",
+    "min_years": 2,
+    "max_years": null,
+    "education_level": "none",
+    "education_fields": [],
+    "description": "Join our product team to build fast, accessible web interfaces with React and TypeScript, working closely with designers.",
+    "responsibilities": [
+      "Build responsive user interfaces with React and TypeScript",
+      "Work with designers to turn prototypes into accessible components",
+      "Improve page performance and loading times",
+      "Write tests for interface behaviour"
+    ],
+    "qualifications": [
+      "Good understanding of web accessibility standards"
+    ],
+    "required_skills": [
+      "React",
+      "TypeScript",
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "preferred_skills": [
+      "Next.js",
+      "Tailwind CSS",
+      "Jest",
+      "Figma"
+    ]
+  },
+  {
+    "title": "Data Analyst",
+    "department": "Business Intelligence",
+    "location": "Hybrid",
+    "employment_type": "full_time",
+    "experience_level": "mid",
+    "min_years": 2,
+    "max_years": null,
+    "education_level": "bachelor",
+    "education_fields": [
+      "Statistics",
+      "Economics"
+    ],
+    "description": "We need a data analyst who can turn raw data into reports and recommendations that business teams act on.",
+    "responsibilities": [
+      "Build and maintain dashboards for sales and operations teams",
+      "Write SQL queries to combine data from several systems",
+      "Design and evaluate experiments",
+      "Present findings to managers in clear language"
+    ],
+    "qualifications": [
+      "Solid grounding in statistics"
+    ],
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "Data Visualization",
+      "Statistics"
+    ],
+    "preferred_skills": [
+      "Python",
+      "Power BI",
+      "Tableau",
+      "A/B Testing"
+    ]
+  },
+  {
+    "title": "Digital Marketing Specialist",
+    "department": "Marketing",
+    "location": "Hamburg, Germany",
+    "employment_type": "full_time",
+    "experience_level": "mid",
+    "min_years": 3,
+    "max_years": null,
+    "education_level": "bachelor",
+    "education_fields": [
+      "Marketing"
+    ],
+    "description": "Plan and run digital campaigns that bring qualified visitors to our website and turn them into leads.",
+    "responsibilities": [
+      "Improve search rankings and grow organic traffic",
+      "Manage paid search campaigns and their budgets",
+      "Write and schedule email campaigns",
+      "Report on campaign performance"
+    ],
+    "qualifications": [],
+    "required_skills": [
+      "SEO",
+      "Google Ads",
+      "Google Analytics",
+      "Content Marketing"
+    ],
+    "preferred_skills": [
+      "HubSpot",
+      "Email Marketing",
+      "Copywriting"
+    ]
+  }
+]
